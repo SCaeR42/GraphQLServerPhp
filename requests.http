@@ -1,0 +1,6 @@
+POST https://testscipts.local/GraphQL/graphql.php
+Content-Type: application/json
+
+{
+  "query": "{ user(id: 1) { name email } }"
+}
